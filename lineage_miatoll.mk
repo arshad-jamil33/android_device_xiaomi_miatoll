@@ -30,3 +30,28 @@ PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="miatoll_global-user 12 SKQ1.211019.001 V14.0.3.0.SJZMIXM release-keys" \
     BuildFingerprint=Redmi/miatoll_global/miatoll:12/RKQ1.211019.001/V14.0.3.0.SJZMIXM:user/release-keys
+
+# AVIUM_VERSION_APPEND_TIME_OF_DAY is a boolean flag to indicate
+AVIUM_VERSION_APPEND_TIME_OF_DAY := true
+
+# Maintainer
+AVIUM_MAINTAINER := キムチandスリーラジ
+
+# Settings
+# Soc model name
+AVIUM_SETTINGS_SOC_MODEL_NAME := Redmi Note 9 Pro series
+# Device code name
+AVIUM_SETTINGS_DEVICE_CODENAME := Miatoll
+
+# GMS
+WITH_GMS := true
+
+# Spoof Props
+AVIUM_FORCE_SET_FAKE_PROP := true
+
+# Flashlight strength
+TORCH_STR_SUPPORTED := true
+
+PERF_ANIM_OVERRIDE := true
+TARGET_OPTIMIZED_DEXOPT := true
+TARGET_BOOT_ANIMATION_RES := 1080
